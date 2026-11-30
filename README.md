@@ -73,7 +73,7 @@ Las páginas incluyen filtros de comuna y año.
 | Archivo de trabajo | Descripción |
 |---|---|
 | `analisis_atencion_ciudadana.ipynb` | Notebook de procesamiento y análisis |
-| `reclamos_procesados.csv` | Base depurada y enriquecida |
+| `reclamos_procesados.zip` | Base depurada y comprimida. Descomprimir para obtener el archivo CSV original. |
 | `analisis_atencion_ciudadana.pbix` | Dashboard interactivo |
 | `Informe_Tecnico_Atencion_Ciudadana.docx` | Metodología, resultados y recomendaciones |
 
